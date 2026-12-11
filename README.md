@@ -98,3 +98,6 @@ Test tests are using `pytest` and can be run from the test directory like this:
 cd test
 python -m pytest
 ```
+uname -a
+command -v nvcc
+nvidia-smi
